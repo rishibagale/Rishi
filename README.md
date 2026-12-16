@@ -29,8 +29,16 @@ mdbook build
 mdbook serve --open
 ```
 
+If you edit the Three.js 3D hardcover showcase under `frontend/`, rebuild the bundled script first:
+
+```bash
+npm install
+npm run build:3d
+```
+
 ## Version Log
 
 | Version | Date | Summary of Changes |
 | :--- | :--- | :--- |
+| `v0.2.0` | 2026-12-16 | Added interactive Three.js hardcover edition (`frontend/`, `theme/js/book-cover-3d.js`) and literary rag-paper/study `mdBook` theme (`theme/css/book-theme.css`, `theme/head.hbs`). |
 | `v0.1.0` | 2026-12-16 | Initial repository scaffold (`mdBook` `v0.5.4`), GitHub Pages workflow, `v1.0` 6-chapter structure, and Chapter 1 outline. |

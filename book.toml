@@ -10,6 +10,8 @@ create-missing = false
 
 [output.html]
 default-theme = "light"
-preferred-dark-theme = "coal"
+preferred-dark-theme = "light"
 site-url = "/Rishi/"
 git-repository-url = "https://github.com/rishibagale/Rishi"
+additional-css = ["theme/css/book-theme.css"]
+additional-js = ["theme/js/book-reader.js", "theme/js/book-cover-3d.js"]

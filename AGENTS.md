@@ -56,7 +56,7 @@ When the user invokes a mode (or implies it), follow these behaviors:
 
 ### Mode D: `BUILD / SHIP`
 - Maintain clean, portable Markdown files compatible with `mdBook` (`book.toml`, `src/SUMMARY.md`).
-- Prevent over-engineering: reject custom CSS/JS distractions until the current chapter draft is complete.
+- Keep presentation styling (`theme/`) and the Three.js 3D frontispiece (`frontend/`) strictly isolated from chapter prose in `src/*.md`. Reject extra UI/feature bloat while drafting chapters.
 - Keep `README.md` updated with a clear changelog of how the author's thinking evolves across versions.
 
 ---
