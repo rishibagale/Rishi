@@ -1,0 +1,14 @@
+[book]
+title = "Rishi's mind"
+authors = ["Rishi bagale"]
+language = "en"
+src = "src"
+
+[build]
+build-dir = "book"
+create-missing = false
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "coal"
+git-repository-url = "https://github.com/rishibagale/Rishi"
