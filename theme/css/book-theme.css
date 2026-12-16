@@ -115,6 +115,7 @@ html.bf-cover-active #mdbook-body-container {
 }
 
 #mdbook-menu-bar .right-buttons a[title="Git repository"],
+#mdbook-menu-bar .right-buttons a[title="Suggest an edit"],
 #mdbook-menu-bar .right-buttons a[title="Print this book"] {
   display: none;
 }

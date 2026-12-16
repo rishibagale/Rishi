@@ -116,13 +116,11 @@
       coverLink.addEventListener("click", function () {
         window.dispatchEvent(new CustomEvent("book:show-cover"));
       });
-      var repoLink = document.createElement("a");
-      repoLink.href = "https://github.com/rishibagale/Rishi";
-      repoLink.target = "_blank";
-      repoLink.rel = "noopener noreferrer";
-      repoLink.textContent = "Source & Version Log (GitHub)";
+      var copyrightNote = document.createElement("span");
+      copyrightNote.className = "book-copyright-note";
+      copyrightNote.textContent = "© 2026 Rishi bagale · All Rights Reserved";
       colophon.appendChild(coverLink);
-      colophon.appendChild(repoLink);
+      colophon.appendChild(copyrightNote);
       scrollbox.appendChild(colophon);
     }
   }
